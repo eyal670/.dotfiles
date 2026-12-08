@@ -512,6 +512,19 @@ click-left = $HOME/.config/bspwm/polybar/scripts/toggle-screen-timeout.sh &
 
 ;; ------
 
+[module/toggle_touchpad]
+type = custom/script
+exec = $HOME/.config/bspwm/polybar/scripts/touchpad-status.sh
+interval = 1
+format = %{T5}<label>%{T-}
+format-foreground = ${color.background}
+format-background = ${color.blue}
+format-padding = 0
+label-padding = 1
+click-left = $HOME/.config/bspwm/polybar/scripts/toggle-touchpad.sh
+
+;; ------
+
 [module/profile-switcher]
 type=custom/script
 exec = $HOME/.config/bspwm/polybar/scripts/profile-switcher/state.sh &
