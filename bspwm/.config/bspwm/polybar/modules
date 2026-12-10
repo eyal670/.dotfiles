@@ -525,6 +525,17 @@ click-left = $HOME/.config/bspwm/polybar/scripts/toggle-touchpad.sh
 
 ;; ------
 
+[module/gamingvideomix]
+type = custom/script
+exec = $HOME/.config/bspwm/polybar/scripts/gamingvideomix.sh
+format-background = ${color.red}
+interval = 300
+format = %{T4}󰗃 %{T-}<label>
+label = %output%
+click-left = xdg-open https://www.youtube.com/@gamingvideosmix
+
+;; ------
+
 [module/profile-switcher]
 type=custom/script
 exec = $HOME/.config/bspwm/polybar/scripts/profile-switcher/state.sh &
