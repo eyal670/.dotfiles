@@ -530,9 +530,10 @@ type = custom/script
 exec = $HOME/.config/bspwm/polybar/scripts/gamingvideomix.sh
 format-background = ${color.red}
 interval = 300
-format = %{T4}󰗃 %{T-}<label>
+format = <label>
 label = %output%
 click-left = xdg-open https://www.youtube.com/@gamingvideosmix
+click-right = if [ -f /tmp/gamingvideosmix-subs-muted ]; then rm /tmp/gamingvideosmix-subs-muted; notify-send "YouTube" "Notifications unmuted"; else touch /tmp/gamingvideosmix-subs-muted; notify-send "YouTube" "Notifications muted"; fi
 
 ;; ------
 
