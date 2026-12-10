@@ -525,9 +525,9 @@ click-left = $HOME/.config/bspwm/polybar/scripts/toggle-touchpad.sh
 
 ;; ------
 
-[module/gamingvideomix]
+[module/gamingvideosmix]
 type = custom/script
-exec = $HOME/.config/bspwm/polybar/scripts/gamingvideomix.sh
+exec = $HOME/.config/bspwm/polybar/scripts/gamingvideosmix.sh
 format-background = ${color.red}
 interval = 300
 format = <label>
