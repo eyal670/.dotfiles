@@ -66,12 +66,33 @@ function ytmp3(){
       return 1
   }
 
+  yt-dlp -x --audio-format mp3 --audio-quality 0 -P "$HOME/Downloads/YouTube" "$1" \
+  && xdg-open "$HOME/Downloads/YouTube"
+}
+function ytmp3-ff(){ 
+  [[ $# -eq 1 ]] || {
+      echo "Usage: ytmp3 <URL> or ytmp3 <videoID>"
+      return 1
+  }
+
   yt-dlp --cookies-from-browser firefox -x --audio-format mp3 --audio-quality 0 -P "$HOME/Downloads/YouTube" "$1" \
   && xdg-open "$HOME/Downloads/YouTube"
 }
 
 # Download youtube as MP4
 function ytmp4() {
+    [[ $# -eq 1 ]] || {
+        echo "Usage: ytmp4 <URL> or ytmp4 <videoID>"
+        return 1
+    }
+
+    yt-dlp \
+        -f "bv*+ba/b" --merge-output-format mp4 \
+        -P "$HOME/Downloads/YouTube" "$1" \
+        && xdg-open "$HOME/Downloads/YouTube"
+}
+
+function ytmp4-ff() {
     [[ $# -eq 1 ]] || {
         echo "Usage: ytmp4 <URL> or ytmp4 <videoID>"
         return 1
